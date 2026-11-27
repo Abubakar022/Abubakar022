@@ -5,7 +5,7 @@
 ### Software Engineer (Mobile & AI/Computer Vision) | BS Computer Science (3.83 / 4.00 CGPA)
 **Riphah International University, Islamabad**
 
-[![Email](https://img.shields.io/badge/Email-abubakardev22%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:abubakardev22@outlook.com)
+[![Email](https://img.shields.io/badge/Email-abubakardev44%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abubakardev44@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abu%20Bakar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abu-bakar-384aa1264)
 [![GitHub](https://img.shields.io/badge/GitHub-Abubakar022-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abubakar022)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B92%20336%206215818-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923366215818)
@@ -20,6 +20,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
@@ -36,7 +37,7 @@
 | **Industry & Internships** | Software & Flutter Internships at **Global Defense Insight (NICAT / NASTP)** and **Election Commission of Pakistan (ECP)** |
 | **Certification** | **Meta Android Developer Certified** |
 | **Research Focus** | **Computer Vision** (**Swin Transformer — 94.03% accuracy** on *Agri Vision* crop disease detection) & **Multimodal / RAG Pipelines** (**PyTorch**, **ChromaDB**) |
-| **Core Stack** | **Flutter**, **Kotlin / Jetpack Compose**, **Go**, **Firebase**, **Node.js**, **PostgreSQL**, **Redis**, **GitHub Actions** |
+| **Core Stack** | **Flutter**, **Kotlin / Jetpack Compose**, **Go**, **Firebase**, **Node.js**, **PostgreSQL**, **MongoDB**, **Redis**, **GitHub Actions** |
 
 ---
 
