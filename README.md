@@ -2,7 +2,7 @@
 
 # Abu Bakar
 
-### Software Engineer (Mobile & AI/Computer Vision) | BS Computer Science (3.83 / 4.00 CGPA)
+### Software Engineer (Flutter, Mobile & AI/Computer Vision) | BS Computer Science
 **Riphah International University, Islamabad**
 
 [![Email](https://img.shields.io/badge/Email-abubakardev44%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abubakardev44@gmail.com)
@@ -13,7 +13,6 @@
 <br />
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin%20%2F%20Jetpack%20Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
@@ -23,6 +22,7 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 
 </div>
 
@@ -37,7 +37,7 @@
 | **Industry & Internships** | Software & Flutter Internships at **Global Defense Insight (NICAT / NASTP)** and **Election Commission of Pakistan (ECP)** |
 | **Certification** | **Meta Android Developer Certified** |
 | **Research Focus** | **Computer Vision** (**Swin Transformer — 94.03% accuracy** on *Agri Vision* crop disease detection) & **Multimodal / RAG Pipelines** (**PyTorch**, **ChromaDB**) |
-| **Core Stack** | **Flutter**, **Kotlin / Jetpack Compose**, **Go**, **Firebase**, **Node.js**, **PostgreSQL**, **MongoDB**, **Redis**, **GitHub Actions** |
+| **Core Stack** | **Flutter**, **Go**, **Python**, **PyTorch**, **Firebase**, **Node.js**, **PostgreSQL**, **MongoDB**, **Redis**, **GitHub Actions**, Kotlin |
 
 ---
 
