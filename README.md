@@ -47,8 +47,8 @@
 | :-: | :--- | :--- | :--- | :--- |
 | 1 | [**Vectralux**](#1-vectralux--led-torch-offline-document-studio--aes-256-vault) | Mobile Utility & Security | `Flutter` `Dart` `AES-256` `Biometrics` | **Google Play Closed Testing** — **AES-256 encrypted vault** & offline document studio |
 | 2 | [**Agri Vision**](#2-agri-vision--ai-powered-crop-health--drone-services) | Applied AI & Computer Vision | `Flutter` `Swin Transformer` `PyTorch` `LLMs` | **94.03% CV accuracy** — Urdu-first crop disease detection & drone booking |
-| 3 | [**Global Defense Insight (GDI)**](#3-global-defense-insight-gdi--real-time-news-platform) | Mobile Media & DevOps | `Flutter` `GetX` `Firebase` `GitHub Actions` | **NICAT / NASTP** — **5-minute automated GitHub Actions push pipeline** |
-| 4 | [**PV Check**](#4-pv-check--solar-panel-brand-verification-app) | Mobile Utility (B2B) | `Flutter` `Dart` `GetX` `WebView` | **Charlie Edge Media** — Unified instant solar panel authenticity verification |
+| 3 | [**Global Defense Insight (GDI)**](#3-global-defense-insight-gdi--real-time-news-platform) | Mobile Media & DevOps | `Flutter` `GetX` `Firebase` `GitHub Actions` | **Charlie Edge Media** — **Flutter news app with GetX, Firebase Auth, offline caching, and a 5-minute automated GitHub Actions push pipeline** |
+| 4 | [**PV Check**](#4-pv-check--solar-panel-brand-verification-app) | Mobile Utility (B2B) | `Flutter` `Dart` `GetX` `WebView` | **PV Check** — B2B Flutter utility (Dart, GetX, WebView) for instant solar panel brand verification |
 | 5 | [**Link Checker**](#5-link-checker--real-time-url-safety-utility) | Mobile Security | `Flutter` `GetX` `REST APIs` | Real-time malicious URL detection with reactive state management |
 | 6 | [**Bisection Solver**](#6-bisection-solver--numerical-analysis-mobile-app) | EdTech & Algorithms | `Flutter` `Dart` `Custom Math Parser` | Step-by-step iterative root approximation with custom expression parsing |
 | 7 | [**LR1 Parser**](#7-lr1-parser--compiler-construction-visualizer) | EdTech & Compilers | `Flutter` `React.js` `Compiler Design` | Automated canonical LR(1) state diagram & parsing table generator |
